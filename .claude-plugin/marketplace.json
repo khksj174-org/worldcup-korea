@@ -8,8 +8,12 @@
   "plugins": [
     {
       "name": "law-consult",
-      "source": ".",
-      "description": "법률상담 팀 통합 플러그인. 2026 FIFA 월드컵 한국 진출 확률 실시간 분석 스킬 포함.",
+      "source": {
+        "type": "github",
+        "repo": "khksj174-org/worldcup-korea",
+        "path": "."
+      },
+      "description": "2026 FIFA 월드컵 한국 진출 확률 실시간 분석 스킬 포함.",
       "version": "1.0.0"
     }
   ]
