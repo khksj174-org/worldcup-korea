@@ -1,0 +1,15 @@
+{
+  "name": "law-consult",
+  "displayName": "법률상담 팀 플러그인",
+  "version": "1.0.0",
+  "description": "법률상담 팀(law-consult)의 스킬·에이전트 모음. 2026 FIFA 월드컵 한국 진출 확률 실시간 분석 등 제공.",
+  "author": {
+    "name": "law-consult team",
+    "email": "forsignmax@gmail.com"
+  },
+  "license": "MIT",
+  "keywords": ["worldcup", "korea", "법률상담", "분석", "보고서"],
+  "skills": "../skills/",
+  "commands": ["../commands/"],
+  "agents": ["../agents/"]
+}

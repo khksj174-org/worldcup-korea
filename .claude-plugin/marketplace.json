@@ -1,0 +1,16 @@
+{
+  "name": "law-consult-marketplace",
+  "owner": {
+    "name": "법률상담 팀",
+    "email": "forsignmax@gmail.com"
+  },
+  "description": "법률상담 팀(law-consult)의 스킬·에이전트 마켓플레이스. 팀 내 개발된 자동화 스킬을 회사 전체에 공유.",
+  "plugins": [
+    {
+      "name": "law-consult",
+      "source": ".",
+      "description": "법률상담 팀 통합 플러그인. 2026 FIFA 월드컵 한국 진출 확률 실시간 분석 스킬 포함.",
+      "version": "1.0.0"
+    }
+  ]
+}
